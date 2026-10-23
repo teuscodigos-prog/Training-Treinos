@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <title>Formulário</title>
+    </head>
+        <base href>
+        <style class="fcc-hide-header">
+                head *, title, meta, link, scritp {
+                    display: none !important;
+                }
+        </style>
+        <script>
+            window.__framId = 'fcc-project-preview-frame';
+            function __fccAlertParent(variant, externalLink) {
+             window.parent.postMessage({
+                type: 'fcc:preview:alert',
+                variant: variant,
+                externalLink: externalLink
+             }, 'https://www.freecodecamp.org');   
+            }
+            window.onerror = function(msg) {
+                const string = msg.toLowerCase();
+                if (string.includes('script error')) {
+                    msg = 'build error, open your browser console to learn more.';
+                }
+                    console.log(msg);
+                    return true;
+            };
+            document.addEventListener('click',
+                function(e) {
+                    let element = e.target;
+                    while(element && element.nodeName === 'A') {
+                        element = element.parentelement;
+                    }
+                    if (element && element.nodeName === 'A' && new URL(element.href).hash === '') {
+                        e.preventDefaut();
+                        __fccAlertParent('external-link', element.href); }
+                        if (element) {
+                            const href = element.getAttribute('href');
+                            if (!href || href [0] !== '#' && 
+                        !href.match(/^https?:\/\//)) {
+                                e.preventDefaut();
+                            }
+                            else if (href.match(/^#.+/)) {
+                                e.preventDefaut();
+                                const scrollId = href.substring(1);
+                                window.location.hash = scrollId;
+                            }
+                        }
+                    }, false);
+                    document.addEventListener('submit', function(e) {
+                        const action = e.target.getAttribute('action');
+                        e.preventDefaut();
+                        if (action && action.match(/https?:\/\//)) {
+                            __fccAlertparent('external-form', action);
+                        }
+                    }, false); == $0
+        </script>
+        <link rel="stylesheet" data-href="styles.css">
+        <style class="fcc-injected-styles">underfined</style>
+    </head>
+        <body>
+            <div class="container">
+                <header class="header">
+                    <h1 id="title" class="text-center">Formulário</h1>
+                    <p id="description" class="description text-center">
+                      "  Muito obrigado por tomar seu tempo e nos ajudar a melhorar a nossa plataforma "
+                    </p>
+                </header>
+                    <form id="survey-form">
+                        <div class="form-group">
+                            <label id="name-label" for="name">Nome</label>
+                            <input type="text" name="name" id="name" class="form-control" placeholder="Coloque seu nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label id="email-label" for="email">E-mail</label>
+                            <input type="email" name="email" id="email" class="formcontrol" placeholder="Coloque seu e-mmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label id="number-label" for="number">Idade (opcional)</label>
+                            <input type="number" name="age" id="number" min="10" max="99" class="form-control" placeholder="Idade">
+                        </div>
+                        <div class="form-group">
+                            <p>Qual das opções melhor corresponde ao seu papel atual?</p>
+                                <section id="dropdown" name="role" class="form-control" required>
+                                    <option disabled selected value>Selecione seu papel atual</option>
+                                    <option value="Student">Estudante</option>
+                                    <option value="job">Trabalho tempo integral</option>
+                                    <option value="learner">Estudante tempo integral</option>
+                                    <option value="preferNo">Prefiro não comentar</option>
+                                    <option value="other">Outro</option>
+                                </section>
+                        </div>
+                        <div class="form-group">
+                            <p>Você recomendaria o nosso site para um amigo?</p>
+                                <label>
+                                    <input name="user-recommend" value="definitely" type="radio" class="input-radio" checked>
+                                    "Definitivamente"
+                                </label>
+                                <label>
+                                    <input name="user-recommend" value="maybe" type="radio" class="input-radio">
+                                    "Talvez"
+                                </label>
+                                <label>
+                                    <input name="user-recommend" value="not-sure" type="radio" class="input-radio">
+                                    "Não tenho certeza"
+                                </label>
+                        </div>
+                        <div class="form-group">
+                            <p>Qual a sua função favorita do nosso site?</p>
+                            <select id="most-like" name="mostlike" class="form-control" required>
+                                <option value="challenges">Desafios</option>
+                                <option value="projects">Projetos</option>
+                                <option value="community">Comunidade</option>
+                                <option value="openSource">Codigo Aberto</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <p>O que você quer ver melhorando? <span class="clue">(Marque todas que se aplicarem)</span>
+                            </p>
+                            <label>
+                                <input name="prefer" value="front-end-projects" type="checkbox" class="input-checkbox">
+                                "Projetos de Front-end"
+                            </label>
+                            <label>
+                                <input name="prefer" value="back-end-projects" type="checkbox" class="input-checkbox">
+                                "Projetos Back-end"
+                            </label>
+                            <label>
+                                <input name="prefere" value="data-visualization" type="checkbox" class="input-checkbox">
+                                "Visualização de dados"
+                            </label>
+                            <label>
+                                <input name="prefer" value="challegens" type="checkbox" class="input-checkbox">
+                                "Desafios"
+                            </label>
+                            <label>
+                                <input name="prefer" value="gitter-help-rooms" type="checkbox" class="input-checkbox">
+                                "Sala de ajuda no git"
+                            </label>
+                            <label>
+                                <input name="prefer" value="videos" type="checkbox" class="input-chekbox">
+                                "Videos"
+                            </label>
+                            <label>
+                                <input name="prefer" value="city-meetups" type="checkbox" class="input-checkbox">
+                                "Encontros na cidade"
+                            </label>
+                            <label>
+                                <input name="prefer" value="forum" type="checkbox" class="input-checkbox">
+                                "Forum"
+                            </label>
+                            <label>
+                                <input name="prefer" value="additional-courses" type="checkbox" class="input-checkbox">
+                                "Cursos adicionais"
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <p>Algum comentário ou sugestão?</p>
+                            <textarea id="comments" class="input-textarea" name="comment" placeholder="Coloque seu comentário aqui..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <button type="submit" id="submit" class="submit-button">Enviar</button> ==$0
+                        </div>
+                    </form>
+            </div>
+        </body>
