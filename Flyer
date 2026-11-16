@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Build an Event Flyer Page</title>
+  <link rel="stylesheet" href="styles.css">
+  <styles class="fcc-injected-styles">
+    html {
+        background-color: gray;
+    }
+
+    body {
+        padding: 50px 10px;
+        margin: 0 auto;
+        width: 90vw;
+        min-height: calc(100vh - 100px);
+        background-color: white;
+        font-family: sans-serif;
+        text-align: 2px;
+    }
+
+    hr {
+        margin: 30px auto;
+        width: 80%;
+        background-color: black;
+        height: 2px;
+    }
+
+    main {
+        margin: 0 auto;
+    }
+
+    section {
+        text-align: center;
+        padding: 50px 5px;
+        vertical-align: top;
+        display: inline-block;
+        min-height: 100px;
+        width: 30%;
+    }
+
+    ul {
+        text-align: left;
+        list-style: inside;
+        padding-left: 10px;
+    }
+  </styles>
+</head>
+
+<body>
+    <header>
+        <img src="https://cdn.freecodecamp.org/curriculum/labs/event.jpg">
+        <h1>São João</h1>
+        <p>Se Juntesse ao nosso São João do colégio São João</p>
+        <p>
+            <b>Quando:</b>
+            <time datetime="2027-06-24">24 de Junho</time>
+            <b>Onde:</b>
+            " Ginásio do Colégio "
+        </p>
+    </header>
+    <hr>
+    <main>
+        <section>
+            <h2>Pontos Altos do São João</h2>
+            <ul>
+                <li>Fogueira</li>
+                <li>Forró</li>
+                <li>Casamento</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Convidados Especiais</h2>
+            <ul>
+                <li>Padre Fábio de Melo</li>
+                <li>Zezo</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Comidas</h2>
+            <ul>
+                <li>Cuscuz Paulista</li>
+                <li>Cangica</li>
+                <li>Broa de Milho</li>
+            </ul>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <p>@ 2027 São João do Colégio Sâo João</p>
+    </footer>
+</body>
+
+</html>
